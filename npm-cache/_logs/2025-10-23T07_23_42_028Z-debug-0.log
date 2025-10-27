@@ -1,0 +1,18 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\mexcapp\binance-futures-tracker\.npmrc
+5 silly config load:file:C:\Users\7ha7s me\.npmrc
+6 silly config load:file:C:\Users\7ha7s me\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm server.js
+8 verbose argv "server.js"
+9 verbose logfile logs-max:10 dir:C:\mexcapp\binance-futures-tracker\npm-cache\_logs\2025-10-23T07_23_42_028Z-
+10 verbose logfile C:\mexcapp\binance-futures-tracker\npm-cache\_logs\2025-10-23T07_23_42_028Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 verbose cwd C:\mexcapp\binance-futures-tracker
+13 verbose os Windows_NT 10.0.26100
+14 verbose node v22.19.0
+15 verbose npm  v10.9.3
+16 verbose exit 1
+17 verbose code 1

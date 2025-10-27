@@ -1,0 +1,150 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\mexcapp\binance-futures-tracker\.npmrc
+5 silly config load:file:C:\Users\7ha7s me\.npmrc
+6 silly config load:file:C:\Users\7ha7s me\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install express ws axios cors
+8 verbose argv "install" "express" "ws" "axios" "cors"
+9 verbose logfile logs-max:10 dir:C:\mexcapp\binance-futures-tracker\npm-cache\_logs\2025-10-24T06_24_50_436Z-
+10 verbose logfile C:\mexcapp\binance-futures-tracker\npm-cache\_logs\2025-10-24T06_24_50_436Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest axios@^1.12.2
+16 silly packumentCache full:https://registry.npmjs.org/axios cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/axios 1124ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmjs.org/axios set size:641343 disposed:false
+19 silly fetch manifest express@^4.21.2
+20 silly packumentCache full:https://registry.npmjs.org/express cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/express 162ms (cache revalidated)
+22 silly packumentCache full:https://registry.npmjs.org/express set size:796286 disposed:false
+23 silly fetch manifest ws@^8.18.3
+24 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/ws 204ms (cache revalidated)
+26 silly packumentCache full:https://registry.npmjs.org/ws set size:410885 disposed:false
+27 silly fetch manifest bufferutil@^4.0.1
+28 silly packumentCache full:https://registry.npmjs.org/bufferutil cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/bufferutil 299ms (cache revalidated)
+30 silly packumentCache full:https://registry.npmjs.org/bufferutil set size:51033 disposed:false
+31 silly fetch manifest utf-8-validate@>=5.0.2
+32 silly packumentCache full:https://registry.npmjs.org/utf-8-validate cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/utf-8-validate 148ms (cache revalidated)
+34 silly packumentCache full:https://registry.npmjs.org/utf-8-validate set size:75205 disposed:false
+35 silly fetch manifest cors@*
+36 silly packumentCache full:https://registry.npmjs.org/cors cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/cors 441ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/cors set size:undefined disposed:false
+39 silly placeDep ROOT axios@1.12.2 REPLACE for: binance-futures-tracker@1.0.0 want: ^1.12.2
+40 silly placeDep ROOT cors@2.8.5 OK for: binance-futures-tracker@1.0.0 want: *
+41 silly placeDep ROOT express@4.21.2 REPLACE for: binance-futures-tracker@1.0.0 want: ^4.21.2
+42 silly placeDep ROOT ws@8.18.3 REPLACE for: binance-futures-tracker@1.0.0 want: ^8.18.3
+43 silly fetch manifest object-assign@^4
+44 silly packumentCache full:https://registry.npmjs.org/object-assign cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/object-assign 121ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/object-assign set size:undefined disposed:false
+47 silly placeDep ROOT object-assign@4.1.1 OK for: cors@2.8.5 want: ^4
+48 silly reify moves {}
+49 silly audit bulk request {
+49 silly audit   accepts: [ '1.3.8' ],
+49 silly audit   'array-flatten': [ '1.1.1' ],
+49 silly audit   asynckit: [ '0.4.0' ],
+49 silly audit   'body-parser': [ '1.20.3' ],
+49 silly audit   bytes: [ '3.1.2' ],
+49 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+49 silly audit   'call-bound': [ '1.0.4' ],
+49 silly audit   'combined-stream': [ '1.0.8' ],
+49 silly audit   'content-disposition': [ '0.5.4' ],
+49 silly audit   'content-type': [ '1.0.5' ],
+49 silly audit   cookie: [ '0.7.1' ],
+49 silly audit   'cookie-signature': [ '1.0.6' ],
+49 silly audit   debug: [ '2.6.9' ],
+49 silly audit   'delayed-stream': [ '1.0.0' ],
+49 silly audit   depd: [ '2.0.0' ],
+49 silly audit   destroy: [ '1.2.0' ],
+49 silly audit   'dunder-proto': [ '1.0.1' ],
+49 silly audit   'ee-first': [ '1.1.1' ],
+49 silly audit   encodeurl: [ '2.0.0', '1.0.2' ],
+49 silly audit   'es-define-property': [ '1.0.1' ],
+49 silly audit   'es-errors': [ '1.3.0' ],
+49 silly audit   'es-object-atoms': [ '1.1.1' ],
+49 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+49 silly audit   'escape-html': [ '1.0.3' ],
+49 silly audit   etag: [ '1.8.1' ],
+49 silly audit   finalhandler: [ '1.3.1' ],
+49 silly audit   'follow-redirects': [ '1.15.11' ],
+49 silly audit   'form-data': [ '4.0.4' ],
+49 silly audit   forwarded: [ '0.2.0' ],
+49 silly audit   fresh: [ '0.5.2' ],
+49 silly audit   'function-bind': [ '1.1.2' ],
+49 silly audit   'get-intrinsic': [ '1.3.0' ],
+49 silly audit   'get-proto': [ '1.0.1' ],
+49 silly audit   gopd: [ '1.2.0' ],
+49 silly audit   'has-symbols': [ '1.1.0' ],
+49 silly audit   'has-tostringtag': [ '1.0.2' ],
+49 silly audit   hasown: [ '2.0.2' ],
+49 silly audit   'http-errors': [ '2.0.0' ],
+49 silly audit   'iconv-lite': [ '0.4.24' ],
+49 silly audit   inherits: [ '2.0.4' ],
+49 silly audit   'ipaddr.js': [ '1.9.1' ],
+49 silly audit   'math-intrinsics': [ '1.1.0' ],
+49 silly audit   'media-typer': [ '0.3.0' ],
+49 silly audit   'merge-descriptors': [ '1.0.3' ],
+49 silly audit   methods: [ '1.1.2' ],
+49 silly audit   mime: [ '1.6.0' ],
+49 silly audit   'mime-db': [ '1.52.0' ],
+49 silly audit   'mime-types': [ '2.1.35' ],
+49 silly audit   ms: [ '2.0.0', '2.1.3' ],
+49 silly audit   negotiator: [ '0.6.3' ],
+49 silly audit   'node-fetch': [ '2.7.0' ],
+49 silly audit   'object-inspect': [ '1.13.4' ],
+49 silly audit   'on-finished': [ '2.4.1' ],
+49 silly audit   parseurl: [ '1.3.3' ],
+49 silly audit   'path-to-regexp': [ '0.1.12' ],
+49 silly audit   'proxy-addr': [ '2.0.7' ],
+49 silly audit   'proxy-from-env': [ '1.1.0' ],
+49 silly audit   qs: [ '6.13.0' ],
+49 silly audit   'range-parser': [ '1.2.1' ],
+49 silly audit   'raw-body': [ '2.5.2' ],
+49 silly audit   'safe-buffer': [ '5.2.1' ],
+49 silly audit   'safer-buffer': [ '2.1.2' ],
+49 silly audit   send: [ '0.19.0' ],
+49 silly audit   'serve-static': [ '1.16.2' ],
+49 silly audit   setprototypeof: [ '1.2.0' ],
+49 silly audit   'side-channel': [ '1.1.0' ],
+49 silly audit   'side-channel-list': [ '1.0.0' ],
+49 silly audit   'side-channel-map': [ '1.0.1' ],
+49 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+49 silly audit   statuses: [ '2.0.1' ],
+49 silly audit   toidentifier: [ '1.0.1' ],
+49 silly audit   tr46: [ '0.0.3' ],
+49 silly audit   'type-is': [ '1.6.18' ],
+49 silly audit   unpipe: [ '1.0.0' ],
+49 silly audit   'utils-merge': [ '1.0.1' ],
+49 silly audit   vary: [ '1.1.2' ],
+49 silly audit   'webidl-conversions': [ '3.0.1' ],
+49 silly audit   'whatwg-url': [ '5.0.0' ],
+49 silly audit   axios: [ '1.12.2' ],
+49 silly audit   cors: [ '2.8.5' ],
+49 silly audit   express: [ '4.21.2' ],
+49 silly audit   ws: [ '8.18.3' ],
+49 silly audit   'object-assign': [ '4.1.1' ]
+49 silly audit }
+50 http cache object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 0ms (cache hit)
+51 http cache cors@https://registry.npmjs.org/cors/-/cors-2.8.5.tgz 0ms (cache hit)
+52 silly tarball no local data for object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz. Extracting by manifest.
+53 silly tarball no local data for cors@https://registry.npmjs.org/cors/-/cors-2.8.5.tgz. Extracting by manifest.
+54 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 284ms
+55 silly audit report {}
+56 http fetch GET 200 https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz 608ms (cache miss)
+57 http fetch GET 200 https://registry.npmjs.org/cors/-/cors-2.8.5.tgz 714ms (cache miss)
+58 silly ADD node_modules/object-assign
+59 silly ADD node_modules/cors
+60 verbose cwd C:\mexcapp\binance-futures-tracker
+61 verbose os Windows_NT 10.0.26100
+62 verbose node v22.19.0
+63 verbose npm  v10.9.3
+64 verbose exit 0
+65 info ok
